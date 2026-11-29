@@ -1,6 +1,32 @@
 Backend Notes:
 
 
+Use of Axios 
+study then and catch in js.
+
+study CORS --> cross verification , that do not allow others to get your data.
+
+solution -
+1. install CORS package 
+
+
+standarization should be api/jokes instead of /jokes in production 
+
+
+Proxy 
+
+we can use different framework like react , vite etc.
+
+but here we have made with vite so we use vite.config.js
+
+stusy dependcy array for , [jokes] in line 20 of APp,jsx,
+
+
+Bad practice in production:
+
+that placing dist folders to backend and use them for directly with app.use(express.static('dist'))
+
+
 We are doing mongoose for ODM
 
 famous tool is : MoonModler ( 
@@ -71,3 +97,88 @@ we have src , public
 under the src we have controllers db middlewares modles routes utils
 
 prettier helps multiple 
+
+
+
+*******************
+File upload -- File handling 
+
+
+backend handles the files ( image , videos and text )
+
+we need to configure Our Current Tech Stack also don't support.
+
+file handling is not handles in your server , we have third party such as AWS.
+
+file upload can be used under utility and some time in middleware 
+
+file upload is not required for all endpoints 
+
+first sevice is Cloudinary 
+
+we also have express fileupload and multer 
+
+we will be using multer 
+
+use multer to upload the file and use the service cloudinary 
+
+we will be going to upload thee file in own server then push to cloudinary.
+
+
+fs is file system it helps to read write and remove , means used in file management
+
+fsPrmoise.unlink(path) -> when file is deleted from computer it is unlinked
+
+
+using multer we will make middlewares
+
+
+******************************
+HTTP Crash Course
+
+
+Http headers:
+
+metadata -> key-value sent along with request and response
+
+caching , authemtication, manage state 
+
+x-prefix is depricted from 2012
+
+
+Request Headers -> from client
+Response Headers -> from Server
+Representation Headers -> encoding / ( graph charts in razorpay ) compression
+Payload Headers -> data (_id , email)
+
+
+Most Common Headers
+
+Accept: application/json
+User-Agent
+Authorization -> bearer jwttoken
+Content-Type --> 
+Cookie - key , value pair 
+Cache-control 
+
+
+CORS
+
+Access-Control-Allow-Origin
+Access-Control-Allow-Credentials
+Access-Control-Allow-Method
+
+
+Security
+
+Cross-Origin-Embedder-Policy
+Cross-Origin-Opener-Policy
+Contnet-Security-Policy
+X-XSS-Protection
+
+
+
+
+
+
+

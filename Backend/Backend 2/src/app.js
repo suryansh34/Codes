@@ -28,4 +28,21 @@ app.use(express.static("public"))
 // for accessing and setting cookies of user 
 app.use(cookieParser())
 
+
+// routes
+// routes import this way 
+import userRouter from './routes/user.routes.js'
+
+// routes declaration 
+// not app.get()
+app.use("/api/v1/users",userRouter)
+
+// http://localhost:8000/api/users
+
+/*
+ app.use("/users",userRouter)
+http://localhost:8000/users/register
+http://localhost:8000/users/login
+*/
+
 export {app}
